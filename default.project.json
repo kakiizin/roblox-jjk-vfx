@@ -1,0 +1,30 @@
+{
+    "name": "JJK-VFX",
+    "tree": {
+        "$className": "DataModel",
+        "ReplicatedStorage": {
+            "$className": "ReplicatedStorage",
+            "VFXModules": {
+                "$path": "src/ReplicatedStorage/VFXModules"
+            }
+        },
+        "StarterPlayer": {
+            "$className": "StarterPlayer",
+            "StarterPlayerScripts": {
+                "$className": "StarterPlayerScripts",
+                "VFXClient": {
+                    "$path": "src/StarterPlayerScripts/VFXClient.lua"
+                }
+            }
+        },
+        "ServerScriptService": {
+            "$className": "ServerScriptService",
+            "VFXServer": {
+                "$path": "src/ServerScriptService/VFXServer.lua"
+            },
+            "ExampleUsage": {
+                "$path": "src/ServerScriptService/ExampleUsage.lua"
+            }
+        }
+    }
+}
